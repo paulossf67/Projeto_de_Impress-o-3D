@@ -1,0 +1,44 @@
+# Render.com Configuration
+# Deploy automatico quando fazer push para GitHub
+
+services:
+  - type: web
+    name: impressao3d-api
+    env: python
+    region: sao-paulo  # Escolha a região mais próxima
+    plan: free
+
+    # Build
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api_p3_integration:app --host 0.0.0.0 --port $PORT
+
+    # Health checks
+    healthCheckPath: /health/live
+    healthCheckInterval: 30
+    healthCheckTimeout: 5
+
+    # Auto-deploy
+    autoDeploy: true
+
+    # Environment
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: WORKERS
+        value: 4
+      - key: TIMEOUT
+        value: 120
+      - key: API_PORT
+        sync: false
+
+  - type: pserv
+    name: impressao3d-db
+    plan: free
+    ipAllowList: []
+
+  - type: redis
+    name: impressao3d-cache
+    plan: free
+    maxmemoryPolicy: allkeys-lru
