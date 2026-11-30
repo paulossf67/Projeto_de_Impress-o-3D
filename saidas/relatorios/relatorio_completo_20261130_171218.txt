@@ -1,0 +1,29 @@
+================================================================================
+RELATÓRIO COMPLETO - SISTEMA DE IMPRESSÃO 3D
+Data: 30/11/2026 17:12:18
+================================================================================
+
+1. ESTATÍSTICAS GERAIS:
+  Total de modelos: 2
+  Total de impressões: 1
+  Impressões concluídas: 0
+  Taxa de sucesso: 0.0%
+  Espaço total: 0.01 MB
+  Tempo total de impressão: 0.0 horas
+
+2. TIPOS DE MODELOS:
+  - engrenagem: 2
+
+3. MATERIAIS UTILIZADOS:
+  - PLA: 1 impressões
+
+4. MODELOS RECENTES (últimos 5):
+  - Engrenagem Demo (engrenagem) - 2026-11-30 20:12:18
+  - Engrenagem 20T M2.0 (engrenagem) - 2026-11-30 20:09:18
+
+5. IMPRESSÕES RECENTES (últimas 5):
+  - ID 1 [iniciada] pendente
+
+================================================================================
+FIM DO RELATÓRIO
+================================================================================

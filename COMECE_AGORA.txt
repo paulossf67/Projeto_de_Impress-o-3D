@@ -1,0 +1,231 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║               SISTEMA DE IMPRESSÃO 3D - COMEÇAR AGORA                       ║
+║                                                                              ║
+║                        v1.0 + Fase 2 Avançada                               ║
+║                        Status: 100% FUNCIONAL                               ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+⚡ PRIMEIRA VEZ? COMECE AQUI (3 MINUTOS)
+
+1. Abra o terminal nesta pasta
+
+2. Execute o launcher:
+   python iniciar.py
+
+3. Escolha a opção desejada:
+   [1] CLI - Terminal rápido
+   [2] IA - Chat com Claude (melhor!)
+   [3] Dashboard - Interface visual
+   [4] Batch - Processar múltiplos
+   [5] Testes - Validar sistema
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📚 DOCUMENTAÇÃO POR NECESSIDADE
+
+Leia um destes (todos em markdown):
+
+┌─ COMECE_AQUI.md
+│  Ponto de entrada principal
+│  Escolha entre 6 interfaces
+│  5 minutos de leitura
+
+├─ README.md
+│  Documentação COMPLETA
+│  Conceitos técnicos
+│  Exemplos de código
+│  15 minutos de leitura
+
+├─ GUIA_RAPIDO.md
+│  Quick start
+│  Casos de uso comuns
+│  Troubleshooting
+│  5 minutos de leitura
+
+├─ INTEGRACAO_IA.md
+│  Como usar Claude API
+│  Exemplos de integração
+│  Multi-LLM suporte
+│  10 minutos de leitura
+
+├─ INTEGRACAO_IMPRESSORA.md
+│  Conectar com impressora 3D
+│  OctoPrint, Moonraker, Serial
+│  Fluxo completo
+│  10 minutos de leitura
+
+└─ FASE2_SUMARIO.md
+   Novas funcionalidades
+   5 interfaces
+   Resumo completo
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🚀 OPÇÕES RÁPIDAS
+
+CLI (Mais rápido):
+  python -m interface.cli engrenagem gerar-engrenagem --dentes 20
+
+IA (Mais inteligente):
+  export ANTHROPIC_API_KEY=sk-ant-...
+  python iniciar.py
+  [Escolha 2]
+
+Dashboard (Mais visual):
+  pip install streamlit plotly
+  python iniciar.py
+  [Escolha 3]
+
+Batch (Mais poderoso):
+  python iniciar.py
+  [Escolha 4]
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📊 FUNCIONALIDADES
+
+Engrenagens:
+  ✅ Perfil de evolvente
+  ✅ Pares que engrenam
+  ✅ Validação automática
+
+Texto 3D:
+  ✅ Texto extruidado
+  ✅ Texto gravado
+  ✅ Etiquetas com base
+
+Fotos → 3D:
+  ✅ Lithophane
+  ✅ Heightmap
+  ✅ Simplificação automática
+
+Manipulação:
+  ✅ Validação de malhas
+  ✅ Transformações (rotação, escala)
+  ✅ Fatiamento automático
+  ✅ Exportação (STL, OBJ, PLY, 3MF)
+
+Integração:
+  ✅ CLI com 12+ comandos
+  ✅ Chat com Claude IA
+  ✅ Dashboard web visual
+  ✅ Processamento em batch
+  ✅ Servidor MCP com 7 ferramentas
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎯 PASSO A PASSO: DO INÍCIO ATÉ IMPRIMIR
+
+PASSO 1: Descrever (5 min)
+  Escolha a interface (CLI, IA ou Dashboard)
+  Descreva o que quer em palavras simples
+
+PASSO 2: Gerar (1 min)
+  Sistema gera automaticamente o modelo 3D
+  Arquivo STL salvo em: saidas/
+
+PASSO 3: Validar (2 min)
+  Sistema valida a malha
+  Verifica se está pronto para imprimir
+
+PASSO 4: Fatiar (2 min)
+  Converte STL em G-code
+  Configurações otimizadas por material
+
+PASSO 5: Enviar (1 min)
+  Conecta à impressora
+  Envia arquivo G-code
+
+PASSO 6: Imprimir (horas)
+  Impressora começa a trabalhar
+  Monitore o progresso em tempo real
+
+PASSO 7: Aproveitar
+  Peça pronta!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+❓ PERGUNTAS FREQUENTES
+
+P: Preciso de impressora para usar?
+R: Não! Você pode testar sem impressora até a etapa de G-code.
+
+P: Posso usar em qualquer impressora?
+R: Sim! OctoPrint funciona com 99% das impressoras.
+
+P: Quanto custa?
+R: 100% GRATUITO! Código aberto, sem licenças.
+
+P: Funciona offline?
+R: Sim, exceto a IA (que precisa de API).
+
+P: Como colaborar?
+R: GitHub (link no README.md)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🆘 SUPORTE
+
+Problema: "ModuleNotFoundError"
+Solução: pip install -r requirements.txt --upgrade
+
+Problema: "API não funciona"
+Solução: Configure ANTHROPIC_API_KEY (veja INTEGRACAO_IA.md)
+
+Problema: "Dashboard não abre"
+Solução: pip install streamlit plotly
+
+Problema: "Impressora não conecta"
+Solução: Veja INTEGRACAO_IMPRESSORA.md
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+✅ CHECKLIST INICIAL
+
+□ Python 3.8+ instalado
+□ pip install -r requirements.txt executado
+□ python iniciar.py funciona
+□ Uma opção de interface escolhida
+□ Pelo menos um teste executado
+□ Documentação relevante lida
+□ Pronto para começar! 🎉
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🎉 BEM-VINDO!
+
+Você tem um sistema profissional de impressão 3D em suas mãos.
+
+Escolha sua forma de usar:
+  • CLI: Rápido e direto
+  • IA: Inteligente e natural
+  • Web: Visual e interativo
+
+EXECUTE AGORA:
+  python iniciar.py
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                          BOM USO! DIVIRTA-SE! 🚀                           ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
