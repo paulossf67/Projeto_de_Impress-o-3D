@@ -1,0 +1,140 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║     🚀 DEPLOY QUICK START - SISTEMA IMPRESSÃO 3D v4.0         ║
+║                                                                ║
+║            Tempo: 15 minutos para produção                    ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+─────────────────────────────────────────────────────────────────
+ ⚡ 3 OPÇÕES DE DEPLOY
+─────────────────────────────────────────────────────────────────
+
+1️⃣  RENDER.COM (RECOMENDADO) ⭐
+   • Tempo: 2-3 min
+   • Custo: Gratuito (750h/mês)
+   • Passos: 11 cliques
+   → Veja: DEPLOY_VISUAL_GUIDE.md
+
+2️⃣  RAILWAY.APP
+   • Tempo: 2-3 min
+   • Custo: Gratuito ($5/mês credits)
+   • Passos: 7 cliques
+   → Veja: DEPLOY_INSTRUCTIONS.md
+
+3️⃣  DOCKER LOCAL
+   • Tempo: 5-10 min
+   • Custo: Nenhum
+   • Para: Teste antes de deploy
+   → docker-compose -f docker-compose.prod.yml up -d
+
+─────────────────────────────────────────────────────────────────
+ 🎯 OPÇÃO 1: RENDER.COM (MAIS FÁCIL)
+─────────────────────────────────────────────────────────────────
+
+PASSO 1: Preparar variáveis (1 min)
+   $ python setup_production.py
+
+   Vai gerar:
+   ✅ .env.production (com secrets aleatórios)
+   ✅ docker-compose.prod.yml
+   ✅ render.yaml
+
+PASSO 2: Ir para Render (2 min)
+   1. Abra https://render.com
+   2. Sign in com GitHub
+   3. New Web Service
+   4. Selecione "Projeto_de_Impress-o-3D"
+   5. Configure (veja DEPLOY_VISUAL_GUIDE.md)
+
+PASSO 3: Adicionar Database (2 min)
+   1. New PostgreSQL
+   2. New Redis
+
+PASSO 4: Deploy! (5-10 min)
+   1. Clique "Deploy"
+   2. Aguarde (2-3 min)
+   3. Veja "Live" em verde ✅
+
+RESULTADO:
+   https://impressao3d-api.onrender.com
+   https://impressao3d-api.onrender.com/api/docs
+
+─────────────────────────────────────────────────────────────────
+ 🐳 OPÇÃO 2: DOCKER LOCAL
+─────────────────────────────────────────────────────────────────
+
+PASSO 1: Setup (1 min)
+   $ python setup_production.py
+
+PASSO 2: Build (10-15 min)
+   $ docker build -t impressao3d:4.0.0 .
+
+PASSO 3: Run (1 min)
+   $ docker-compose -f docker-compose.prod.yml up -d
+
+PASSO 4: Verificar (1 min)
+   $ python health_check_advanced.py
+
+RESULTADO:
+   http://localhost:8000/health/live
+   http://localhost:8000/api/docs
+
+─────────────────────────────────────────────────────────────────
+ 📋 PRÓXIMOS PASSOS
+─────────────────────────────────────────────────────────────────
+
+□ Executar: python setup_production.py
+□ Ler: DEPLOY_VISUAL_GUIDE.md (passo-a-passo com imagens)
+□ Ou executar: deploy_render.bat (Windows) ou deploy_render.sh (Linux/Mac)
+□ Testar: python health_check_advanced.py
+
+─────────────────────────────────────────────────────────────────
+ 📚 DOCUMENTAÇÃO
+─────────────────────────────────────────────────────────────────
+
+DEPLOY_VISUAL_GUIDE.md ............... Guia visual passo-a-passo
+DEPLOY_INSTRUCTIONS.md .............. Deploy em Render/Railway/Docker
+PRODUCTION_READY.md ................. Checklist de produção
+QUICK_START.md ...................... Setup rápido local
+setup_production.py ................. Gerador automático de config
+health_check_advanced.py ............ Testes de saúde do sistema
+
+─────────────────────────────────────────────────────────────────
+ 🎓 URLS IMPORTANTES
+─────────────────────────────────────────────────────────────────
+
+GitHub:        https://github.com/paulossf67/Projeto_de_Impress-o-3D
+Render:        https://render.com
+Railway:       https://railway.app
+Docker:        https://docs.docker.com
+FastAPI:       https://fastapi.tiangolo.com
+PostgreSQL:    https://www.postgresql.org
+Redis:         https://redis.io
+
+─────────────────────────────────────────────────────────────────
+ ⚡ COMEÇAR AGORA!
+─────────────────────────────────────────────────────────────────
+
+Windows:  python setup_production.py --render
+Linux:    python3 setup_production.py --render
+Mac:      python3 setup_production.py --render
+
+Ou abra: DEPLOY_VISUAL_GUIDE.md para guia visual completo
+
+─────────────────────────────────────────────────────────────────
+ 🚀 RESULTADO FINAL
+─────────────────────────────────────────────────────────────────
+
+✅ API: https://impressao3d-api.onrender.com
+✅ Docs: https://impressao3d-api.onrender.com/api/docs
+✅ Health: https://impressao3d-api.onrender.com/health/live
+✅ Database: PostgreSQL 15 (automático)
+✅ Cache: Redis 7 (automático)
+✅ HTTPS: Automático
+✅ Uptime: 99.9%
+✅ Auto-deploy: Ligado
+
+Pronto em ~15 minutos! 🎉
+
+════════════════════════════════════════════════════════════════
