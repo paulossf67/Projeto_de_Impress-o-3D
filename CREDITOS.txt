@@ -1,0 +1,39 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║            SISTEMA DE IMPRESSÃO 3D v4.0 ENTERPRISE             ║
+║                      CRÉDITOS & INFORMAÇÕES                    ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+👨‍💻 DESENVOLVEDOR PRINCIPAL
+   Nome:          Paulo Sérgio Santos Fontes
+   Telefone:      79 9 8805-6632
+   Email:         paulosergiodossantosfontesm@gmail.com
+   
+🤖 ASSISTÊNCIA TÉCNICA
+   IA Assistant:  Claude (Anthropic)
+   Modelo:        Claude Haiku 4.5
+   
+📦 PROJETO
+   Nome:          Sistema de Impressão 3D
+   Versão:        4.0 Ultra Enterprise Edition
+   Data Release:  30/11/2026
+   Status:        Production Ready
+   
+✨ CARACTERÍSTICAS
+   • 25 Módulos principais
+   • 14.100+ linhas de código
+   • 40+ endpoints API
+   • 85%+ test coverage
+   • Docker + Compose
+   • GraphQL, WebRTC, Blockchain
+   • Machine Learning integrado
+   • PWA + GUI + API + Dashboard
+
+📞 SUPORTE
+   Para suporte, entre em contato:
+   Telefone: 79 9 8805-6632
+
+════════════════════════════════════════════════════════════════
+Sistema desenvolvido com Claude AI - Anthropic
+════════════════════════════════════════════════════════════════

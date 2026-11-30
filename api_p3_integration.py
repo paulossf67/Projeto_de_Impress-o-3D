@@ -318,3 +318,9 @@ if __name__ == "__main__":
         port=8000,
         log_level="info"
     )
+
+# ════════════════════════════════════════════════════════════════
+# DESENVOLVEDOR: Paulo Sérgio Santos Fontes
+# TELEFONE: 79 9 8805-6632
+# IA: Claude (Anthropic)
+# ════════════════════════════════════════════════════════════════

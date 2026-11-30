@@ -1,0 +1,54 @@
+# Code ownership configuration for automatic reviewer assignment
+
+# Global owners
+* @your-org/maintainers
+
+# API and Core
+/api_*.py @your-org/api-team
+/api_rest.py @your-org/api-team
+/api_p3_integration.py @your-org/api-team
+/graphql_api.py @your-org/api-team
+
+# Database and Models
+/banco_dados.py @your-org/database-team
+/migrations_config.py @your-org/database-team
+
+# Authentication and Security
+/autenticacao.py @your-org/security-team
+/security_advanced.py @your-org/security-team
+
+# Machine Learning
+/machine_learning.py @your-org/ml-team
+/advanced_ml.py @your-org/ml-team
+
+# Frontend
+/dashboard_*.py @your-org/frontend-team
+/streamlit_app.py @your-org/frontend-team
+/visualizador_3d*.py @your-org/frontend-team
+
+# Integrations
+/integracao_*.py @your-org/integrations-team
+/octoprint_client.py @your-org/integrations-team
+
+# DevOps and Infrastructure
+/Dockerfile @your-org/devops-team
+/docker-compose.yml @your-org/devops-team
+/.github/workflows/ @your-org/devops-team
+/nginx.conf @your-org/devops-team
+
+# Tests
+/tests/ @your-org/qa-team
+/testes/ @your-org/qa-team
+
+# Documentation
+/DEPLOYMENT.md @your-org/devops-team
+/CONTRIBUTING.md @your-org/maintainers
+/README*.md @your-org/maintainers
+/CHANGELOG.md @your-org/maintainers
+/docs/ @your-org/maintainers
+
+# Configuration
+/.github/ @your-org/maintainers
+/requirements.txt @your-org/maintainers
+/.env.example @your-org/maintainers
+/VERSION @your-org/maintainers

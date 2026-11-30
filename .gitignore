@@ -47,3 +47,12 @@ Thumbs.db
 # Docker
 docker-compose.override.yml
 .dockerignore
+
+# Executables & Large Files
+*.exe
+*.pkg
+executaveis/
+build_gui/main/
+*.bin
+*.iso
+*.dmg

@@ -1,0 +1,78 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version (e.g., 4.0.0)'
+        required: true
+      release_type:
+        description: 'Release type'
+        required: true
+        default: 'release'
+        type: choice
+        options:
+          - release
+          - prerelease
+          - draft
+
+jobs:
+  prepare-release:
+    name: Prepare Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Git
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+
+      - name: Update VERSION file
+        id: version
+        run: |
+          VERSION=${{ github.event.inputs.version }}
+          echo "$VERSION" > VERSION
+          echo "VERSION=$VERSION" >> $GITHUB_OUTPUT
+
+          git add VERSION
+          git commit -m "chore: bump version to $VERSION"
+          git push
+
+      - name: Update CHANGELOG
+        run: |
+          VERSION=${{ steps.version.outputs.VERSION }}
+          CURRENT_DATE=$(date +"%Y-%m-%d")
+
+          # Create new entry in CHANGELOG
+          sed -i "1s/^/## [$VERSION] - $CURRENT_DATE\n\n### Added\n- Release version $VERSION\n\n/" CHANGELOG.md
+
+          git add CHANGELOG.md
+          git commit -m "chore: update changelog for version $VERSION"
+          git push
+
+      - name: Create Git tag
+        run: |
+          VERSION=${{ steps.version.outputs.VERSION }}
+          git tag -a "v$VERSION" -m "Release version $VERSION"
+          git push origin "v$VERSION"
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          tag_name: v${{ steps.version.outputs.VERSION }}
+          name: Release v${{ steps.version.outputs.VERSION }}
+          draft: ${{ github.event.inputs.release_type == 'draft' }}
+          prerelease: ${{ github.event.inputs.release_type == 'prerelease' }}
+          files: |
+            VERSION
+            CHANGELOG.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -9,9 +9,7 @@ Uso:
 import warnings
 warnings.filterwarnings("ignore")
 
-import os
 import sys
-import threading
 from pathlib import Path
 
 # Adiciona o diretório atual ao path
@@ -19,7 +17,6 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 try:
     import customtkinter as ctk
-    from PIL import Image, ImageTk
 except ImportError as e:
     print(f"ERRO: Biblioteca não encontrada: {e}")
     print("Instale com: pip install customtkinter pillow")
@@ -28,7 +25,6 @@ except ImportError as e:
 # Importações do projeto
 from geometria import Engrenagem, Texto3D
 from malha import ManipuladorMalha
-from mcp_server import listar_ferramentas
 
 
 class App(ctk.CTk):
@@ -66,7 +62,7 @@ class App(ctk.CTk):
 
         try:
             self.state("zoomed")
-        except:
+        except (RuntimeError, AttributeError):
             pass
 
         # Layout principal
@@ -326,20 +322,24 @@ class App(ctk.CTk):
         def gerar():
             try:
                 texto = texto_entry.get()
-                tamanho = float(tamanho_entry.get())
+                tamanho = int(float(tamanho_entry.get()))
 
                 txt = Texto3D(texto, tamanho=tamanho, altura=5)
                 modelo = txt.gerar_texto_3d()
 
                 if modelo:
-                    caminho = f"saidas/texto_gui.stl"
+                    caminho = "saidas/texto_gui.stl"
                     modelo.export(caminho)
                     self.mostrar_mensagem("Sucesso!", f"Texto gerado:\n{caminho}")
                 else:
                     self.mostrar_erro("Erro", "Falha ao gerar")
 
+            except ValueError as e:
+                self.mostrar_erro("Erro", f"Valor inválido: {e}")
+            except FileNotFoundError as e:
+                self.mostrar_erro("Erro", f"Arquivo não encontrado: {e}")
             except Exception as e:
-                self.mostrar_erro("Erro", f"{e}")
+                self.mostrar_erro("Erro", f"Erro inesperado: {e}")
 
         btn = ctk.CTkButton(frame, text="Gerar Texto", command=gerar, height=40)
         btn.pack(fill="x", pady=20)
@@ -443,3 +443,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ════════════════════════════════════════════════════════════════
+# DESENVOLVEDOR: Paulo Sérgio Santos Fontes
+# TELEFONE: 79 9 8805-6632
+# IA: Claude (Anthropic)
+# ════════════════════════════════════════════════════════════════

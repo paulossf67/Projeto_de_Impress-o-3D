@@ -1,3 +1,4 @@
+# Core Dependencies
 numpy>=1.21.0
 trimesh>=3.15.0
 pillow>=9.0.0
@@ -5,28 +6,85 @@ cadquery>=2.3.0
 scipy>=1.7.0
 click>=8.0.0
 matplotlib>=3.5.0
+
+# Web Framework & API
 fastapi>=0.100.0
 uvicorn>=0.23.0
 pydantic>=2.0.0
+pydantic[email]>=2.0.0
 python-multipart>=0.0.5
+
+# UI
 customtkinter>=5.0.0
 streamlit>=1.28.0
+
+# Testing & Quality
 pytest>=7.4.0
 pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Caching & Database
 redis>=5.0.0
 sqlalchemy>=2.0.0
 alembic>=1.12.0
+
+# Configuration & Environment
 python-dotenv>=1.0.0
+
+# Security & Authentication
 pyjwt>=2.8.0
 cryptography>=41.0.0
+pyotp>=2.9.0  # 2FA/TOTP
+bcrypt>=4.1.0
+
+# HTTP & Requests
 requests>=2.31.0
 httpx>=0.25.0
+aiohttp>=3.9.0
+
+# Cloud & Storage
 google-auth>=2.25.0
 google-cloud-storage>=2.10.0
 boto3>=1.28.0
-octoprint-api>=0.1.0
-aiosmtplib>=3.0.0
+
+# Compression
+brotli>=1.1.0
+gzip  # built-in
+
+# Data Format Support
+pyyaml>=6.0
 jinja2>=3.1.0
+
+# 3D & Media
 pillow-heif>=0.17.0
 opencv-python>=4.8.0
 tensorflow>=2.13.0
+
+# Integrations
+octoprint-api>=0.1.0
+aiosmtplib>=3.0.0
+
+# Monitoring & Observability
+psutil>=5.9.0  # System monitoring
+prometheus-client>=0.17.0
+
+# Performance Profiling
+memory-profiler>=0.61.0
+
+# Serialization
+msgpack>=1.0.0
+cloudpickle>=2.2.0
+
+# Async & Concurrency
+celery>=5.3.0  # Task queue (optional)
+asyncio-contextmanager>=1.0.0
+
+# Development & Debugging
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+isort>=5.12.0
+
+# Documentation
+sphinx>=7.0.0
+sphinx-rtd-theme>=1.3.0

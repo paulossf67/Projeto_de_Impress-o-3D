@@ -5,8 +5,6 @@ Converte texto em slido 3D extrudando glfos de fontes TrueType.
 """
 
 import cadquery as cq
-from pathlib import Path
-import os
 
 
 class Texto3D:
@@ -136,3 +134,4 @@ def criar_etiqueta_simples(texto, largura=80, altura=40, profundidade=2):
     """
     obj_texto = Texto3D(texto, tamanho=14, altura=profundidade-0.5)
     return obj_texto.gerar_etiqueta(largura, altura, profundidade)
+
