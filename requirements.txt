@@ -57,7 +57,7 @@ jinja2>=3.1.0
 
 # 3D & Media
 pillow-heif>=0.17.0
-opencv-python>=4.8.0
+opencv-python>=5.1.0.95
 tensorflow>=2.13.0
 
 # Integrations
