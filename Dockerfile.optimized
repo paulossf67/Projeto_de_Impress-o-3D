@@ -4,7 +4,7 @@
 # ════════════════════════════════════════════════════════════════
 # STAGE 1: Builder - Compilar dependências
 # ════════════════════════════════════════════════════════════════
-FROM python:3.11-slim as builder
+FROM python:3.13-slim as builder
 
 WORKDIR /build
 
@@ -23,7 +23,7 @@ RUN pip wheel --no-cache-dir --no-deps --wheel-dir /build/wheels -r requirements
 # ════════════════════════════════════════════════════════════════
 # STAGE 2: Runtime - Minimal production image
 # ════════════════════════════════════════════════════════════════
-FROM python:3.11-slim
+FROM python:3.13-slim
 
 # Metadata
 LABEL maintainer="Paulo Sergio Santos Fontes <paulosergiodossantosfontesm@gmail.com>"
